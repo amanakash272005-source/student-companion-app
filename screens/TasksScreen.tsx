@@ -378,59 +378,69 @@ export default function TasksScreen() {
     </View>
   );
 }
-
 const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
+
   errorCard: {
     marginHorizontal: Spacing.lg,
     marginTop: Spacing.lg,
     marginBottom: Spacing.lg,
   },
+
   statsCard: {
     marginHorizontal: Spacing.lg,
     marginTop: Spacing.lg,
     marginBottom: Spacing.lg,
   },
+
   statsContent: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
   },
+
   statsDivider: {
     width: 1,
     height: 40,
     backgroundColor: '#E5E7EB',
     marginHorizontal: Spacing.md,
   },
+
   progressBar: {
     height: 8,
     borderRadius: BorderRadius.full,
     overflow: 'hidden',
   },
+
   progressFill: {
     height: '100%',
     borderRadius: BorderRadius.full,
   },
+
   formCard: {
     marginHorizontal: Spacing.lg,
     marginBottom: Spacing.lg,
   },
+
   formActions: {
     flexDirection: 'row',
     gap: Spacing.md,
   },
+
   taskCard: {
     marginHorizontal: Spacing.lg,
     marginBottom: Spacing.lg,
   },
+
   taskContent: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: Spacing.md,
-    marginBottom: Spacing.md,
+    flex: 1,
   },
+
   checkbox: {
     width: 32,
     height: 32,
@@ -439,11 +449,13 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     flexShrink: 0,
   },
+
   taskActions: {
     flexDirection: 'row',
     gap: Spacing.md,
     justifyContent: 'flex-end',
   },
+
   actionButton: {
     width: 36,
     height: 36,
@@ -451,84 +463,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
+
   listContent: {
     paddingBottom: Spacing.xxl,
   },
-const styles = StyleSheet.create({
-  input: {
-    borderWidth: 1,
-    borderColor: "#ddd",
-    borderRadius: 10,
-    padding: 12,
-    marginBottom: 10,
-    fontSize: 16,
-  },
-
-  addBtn: {
-    backgroundColor: "#4f46e5",
-    padding: 12,
-    borderRadius: 10,
-  },
-
-  addText: {
-    color: "white",
-    textAlign: "center",
-    fontWeight: "bold",
-    fontSize: 16,
-  },
-
-  stats: {
-    marginVertical: 10,
-    color: "#555",
-    fontSize: 14,
-  },
-
-  card: {
-    flexDirection: "row",
-    alignItems: "center",
-    backgroundColor: "white",
-    padding: 15,
-    borderRadius: 15,
-    marginBottom: 10,
-    shadowColor: "#000",
-    shadowOpacity: 0.08,
-    shadowRadius: 6,
-    elevation: 2,
-  },
-
-  checkbox: {
-    marginRight: 10,
-  },
-
-  taskText: {
-    flex: 1,
-    fontSize: 16,
-    color: "#333",
-  },
-
-  completed: {
-    textDecorationLine: "line-through",
-    color: "gray",
-  },
-
-  actions: {
-    flexDirection: "row",
-  },
-
-  actionButton: {
-    marginLeft: 10,
-    padding: 5,
-  },
-
-  emptyContainer: {
-    alignItems: "center",
-    justifyContent: "center",
-    paddingVertical: 50,
-  },
-
-  emptyText: {
-    marginTop: 10,
-    color: "#999",
-    fontSize: 16,
-  },
-}); 
+});
